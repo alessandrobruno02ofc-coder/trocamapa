@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "trocamapa",
+  "version": "1.0.0",
+  "name": "Troca Mapa (visual)",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "trocamapa.TrocaMapa"
+    ]
+  },
+  "mixins": [
+    "trocamapa.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}

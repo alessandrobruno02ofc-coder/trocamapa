@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "trocamapa.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MapRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
